@@ -1,0 +1,68 @@
+tonggpt:
+  model_name: qwen3-vl-plus # qwen3-vl-plus
+  region: eastus
+  api_key: 
+  open_ai_client_type: openai # or azure
+  endpoint: https://dashscope.aliyuncs.com/compatible-mode/v1
+
+visualizer:
+  model_name: qwen3-vl-plus # qwen3-vl-plus
+  region: eastus
+  api_key: 
+  open_ai_client_type: 'openai' # or azure
+  endpoint: https://dashscope.aliyuncs.com/compatible-mode/v1
+
+gptcom:
+  model_name: "gpt-5-chat"
+
+qwenmax:
+  model_name: "qwen3-max"
+  endpoint: https://dashscope.aliyuncs.com/compatible-mode/v1
+  open_ai_client_type: openai
+  api_key:
+
+qwen25:
+  model_name: ./Qwen2.5-VL-7B-Instruct
+
+qwen2:
+  model_name: ./Qwen2-VL-7B-Instruct
+
+qwensmall:
+  model_name: ./Qwen2.5-VL-3B-Instruct
+
+minicpm:
+  model_name: ./MiniCPM-VL-4_5
+
+cpmsmall:
+  model_name: ./MiniCPM-VL-4
+
+cpmlla:
+  model_name: ./MiniCPM-Lla-VL-2_5
+
+agent_controller:
+  engine_type: qwen # qwen, minicpm, tonggpt
+
+web_qa:
+  model_name: qwen3-vl-plus # qwen3-vl-plus
+  endpoint: https://dashscope.aliyuncs.com/compatible-mode/v1
+  open_ai_client_type: openai
+  api_key:
+
+internvl2:
+  model_name: OpenGVLab/InternVL2-8B
+
+llava:
+  model_name: Lin-Chen/open-llava-next-llama3-8b
+
+search_agent:
+  type: api
+  model_name: qwen3-vl-plus # qwen3-vl-plus
+  region: eastus
+  api_key: 
+  open_ai_client_type: openai
+  endpoint: https://dashscope.aliyuncs.com/compatible-mode/v1
+
+search_engine:
+  -
+    cx: 
+    key: 
